@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Estadísticas de Mi Juego</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏆 Mis Estadísticas</h1>
+
+        <div class="player-info">
+            <h2 id="playerName">Jugador</h2>
+            <p id="totalTime">Tiempo total: 0h 0m</p>
+        </div>
+
+        <div class="games-stats">
+            <h3>Minijuegos</h3>
+            <div id="gamesList"></div>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="playerIdInput" placeholder="Ingresa tu ID de jugador">
+            <button onclick="loadStats()">Cargar Estadísticas</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
